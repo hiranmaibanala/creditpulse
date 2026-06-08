@@ -1,0 +1,25 @@
+# Dependencies
+node_modules/
+*/node_modules/
+
+# Environment files — NEVER push these
+.env
+*/.env
+backend/.env
+frontend/.env
+
+# Build output
+dist/
+build/
+
+# Uploads folder contents
+backend/uploads/*
+!backend/uploads/.gitkeep
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+npm-debug.log*
